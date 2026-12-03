@@ -1,3 +1,14 @@
+/**
+ * @file modeBetaCipher.cpp
+ * @author Бессонов А.О.
+ * @version 1.0
+ * @date 04.12.2026
+ * @copyright ИБСТ ПГУ
+ * @brief Реализация модуля шифрования методом маршрутной перестановки.
+ * @details Содержит реализацию методов класса modeBetaCipher:
+ *          конструктора, encrypt(), decrypt() и вспомогательных методов.
+ */
+
 #include "modeBetaCipher.h"
 #include <vector>
 

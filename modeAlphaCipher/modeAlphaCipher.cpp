@@ -1,3 +1,14 @@
+/**
+ * @file modeAlphaCipher.cpp
+ * @author Бессонов А.О.
+ * @version 1.0
+ * @date 04.12.2026
+ * @copyright ИБСТ ПГУ
+ * @brief Реализация модуля шифрования методом Гронсвельда.
+ * @details Содержит реализацию методов класса modAlphaCipher:
+ *          конструктора, encrypt(), decrypt() и вспомогательных методов.
+ */
+
 #include "modeAlphaCipher.h"
 #include <cwctype>
 
