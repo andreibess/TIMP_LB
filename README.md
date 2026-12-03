@@ -19,6 +19,8 @@
 
 ```bash
 sudo apt-get update
+```
+```bash
 sudo apt-get install build-essential libunittest++-dev
 ```
 
